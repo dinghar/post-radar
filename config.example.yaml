@@ -1,0 +1,27 @@
+products:
+  - name: "My Product"
+    description: "A short description of your product used to match relevant posts."
+    keywords: ["keyword one", "keyword two"]
+    # subreddits: ["selfhosted", "SideProject", "webdev"]
+
+sources:
+  reddit:
+    client_id: "YOUR_REDDIT_CLIENT_ID"
+    client_secret: "YOUR_REDDIT_CLIENT_SECRET"
+  twitter:
+    bearer_token: "YOUR_TWITTER_BEARER_TOKEN"
+  # HN needs no auth
+
+anthropic:
+  api_key: "YOUR_ANTHROPIC_API_KEY"
+
+email:
+  smtp_host: "smtp.gmail.com"
+  smtp_port: 587
+  username: "you@gmail.com"
+  password: "YOUR_APP_PASSWORD"   # use a Gmail app password, not your account password
+  from: "you@gmail.com"
+  to: "you@gmail.com"
+
+schedule:
+  interval: "24h"   # how often to scan

@@ -1,0 +1,8 @@
+# config contains secrets — never commit
+config.yaml
+
+# built binary
+post-radar
+
+# Go
+*.test
